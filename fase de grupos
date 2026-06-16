@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bolão Copa do Mundo 2026</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+    background:#f4f4f4;
+}
+h1{
+    text-align:center;
+    color:#006400;
+}
+.rodada{
+    background:white;
+    margin-bottom:20px;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 0 5px rgba(0,0,0,.2);
+}
+.jogo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:8px 0;
+    flex-wrap:wrap;
+}
+input[type=number]{
+    width:50px;
+    padding:5px;
+}
+button{
+    background:#006400;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🏆 Bolão Copa do Mundo 2026</h1>
+
+<form>
+
+<div class="rodada">
+<h2>16/06</h2>
+
+<div class="jogo">
+15h - França
+<input type="number">
+x
+<input type="number">
+Senegal
+</div>
+
+<div class="jogo">
+18h - Iraque
+<input type="number">
+x
+<input type="number">
+Noruega
+</div>
+
+<div class="jogo">
+21h - Argentina
+<input type="number">
+x
+<input type="number">
+Argélia
+</div>
+</div>
+
+<div class="rodada">
+<h2>17/06</h2>
+
+<div class="jogo">
+13h - Portugal
+<input type="number">
+x
+<input type="number">
+RD Congo
+</div>
+
+<div class="jogo">
+16h - Inglaterra
+<input type="number">
+x
+<input type="number">
+Croácia
+</div>
+
+<div class="jogo">
+19h - Gana
+<input type="number">
+x
+<input type="number">
+Panamá
+</div>
+
+<div class="jogo">
+22h - Uzbequistão
+<input type="number">
+x
+<input type="number">
+Colômbia
+</div>
+
+</div>
+
+<div class="rodada">
+<h2>18/06</h2>
+
+<div class="jogo">12h - Tchéquia <input type="number"> x <input type="number"> África do Sul</div>
+<div class="jogo">15h - Suíça <input type="number"> x <input type="number"> Bósnia</div>
+<div class="jogo">18h - Canadá <input type="number"> x <input type="number"> Catar</div>
+<div class="jogo">21h - México <input type="number"> x <input type="number"> Coreia do Sul</div>
+
+</div>
+
+<div class="rodada">
+<h2>19/06</h2>
+
+<div class="jogo">15h - EUA <input type="number"> x <input type="number"> Austrália</div>
+<div class="jogo">18h - Escócia <input type="number"> x <input type="number"> Marrocos</div>
+<div class="jogo">20h30 - Brasil <input type="number"> x <input type="number"> Haiti</div>
+<div class="jogo">23h - Turquia <input type="number"> x <input type="number"> Paraguai</div>
+
+</div>
+
+<p style="text-align:center;">
+<button type="button" onclick="salvar()">Salvar Palpites</button>
+</p>
+
+</form>
+
+<script>
+function salvar(){
+    alert("Palpites registrados! Compartilhe o link do bolão com seus amigos.");
+}
+</script>
+
+</body>
+</html>
